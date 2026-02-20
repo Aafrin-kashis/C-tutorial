@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main()
+{
+    //Do while loop
+    /*syntax-do{
+    //do something
+    }while(condition);*/
+    int i=1;
+    do{
+        printf("%d\n",i);
+        i++;
+    }while(i<=5);
+    return 0;
+}
